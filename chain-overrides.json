@@ -545,5 +545,9 @@
     "fetchContractCreationTxUsing": {
       "blockscoutApi": { "url": "https://blockscout-backend-uat.evm.mirasmanda.uz" }
     }
+  },
+  "69797": {
+    "sourcifyName": "OysBio Chain",
+    "rpc": ["https://rpc.oys.bio"]
   }
 }
